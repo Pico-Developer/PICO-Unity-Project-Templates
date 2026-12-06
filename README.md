@@ -40,6 +40,10 @@
 - `PICOXR` / `PICOSpatial`：使用 PICO XR 作为 XR Provider（`PXR_Loader`）。
 - `OpenXR`：使用 Unity OpenXR 作为 XR Provider（`OpenXRLoader`），并引入 `com.unity.xr.openxr`、`com.unity.xr.compositionlayers` 等 OpenXR 相关包。
 
+### 可选 IDE 集成
+
+模板不默认安装 Trae 的 Unity 编辑器集成。使用 Trae 且需要该集成时，可在 Unity Package Manager 中选择 **Add package from git URL**，按需安装 `https://github.com/Pico-Developer/TRAE-Editor-Unity.git#main`。其他 IDE 无需安装此包。
+
 ### 适用场景
 
 - `PICOXR`：适合以 PICO XR SDK 为主要运行时接入方式的 PICO 设备项目。
@@ -103,6 +107,10 @@ The template projects reference PICO Unity SDK packages (`com.bytedance.pico.xr`
 
 - `PICOXR` / `PICOSpatial`: Use PICO XR as the XR provider (`PXR_Loader`).
 - `OpenXR`: Uses Unity OpenXR as the XR provider (`OpenXRLoader`) and adds OpenXR-related packages such as `com.unity.xr.openxr` and `com.unity.xr.compositionlayers`.
+
+### Optional IDE Integration
+
+The templates do not install the Trae Unity editor integration by default. If you use Trae and need the integration, select **Add package from git URL** in Unity Package Manager and install `https://github.com/Pico-Developer/TRAE-Editor-Unity.git#main`. Other IDEs do not need this package.
 
 ### Use Cases
 
